@@ -19,7 +19,7 @@
 
 ### 🎨 Frontend
 <p>
-  <img src="https://skills-icons.vercel.app/api/icons?i=html,css,javascript,bootstrap&theme=dark" />
+  <img src="https://skills-icons.vercel.app/api/icons?i=html,css,javascript,bootstrap,react&theme=dark" />
 </p>
 
 ### 💻 Backend
